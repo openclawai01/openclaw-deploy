@@ -316,7 +316,7 @@ try {
         $continue = Read-Host "是否继续尝试启动服务？(Y/N，默认 Y)"
         if ($continue -eq "N" -or $continue -eq "n") {
             Write-Host "$YELLOW已取消服务启动$RESET"
-            Write-Host "$BLUE   请右键点击 PowerShell，选择"以管理员身份运行"后重试$RESET"
+            Write-Host "$BLUE   请右键点击 PowerShell，选择'以管理员身份运行'后重试$RESET"
             exit 0
         }
     }
